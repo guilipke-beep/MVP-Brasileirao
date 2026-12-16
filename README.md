@@ -18,7 +18,7 @@ Análise exploratória e pré-processamento de dados das partidas da Série A, p
 
 ## Como executar
 
-1. Abra o notebook no Google Colab: [[PREENCHER: link do Colab]]
+1. Abra o notebook no Google Colab: https://colab.research.google.com/github/guilipke-beep/MVP-Brasileirao/blob/main/MVP_Brasileirao.ipynb
 2. Execute **Ambiente de execução → Executar tudo**.
 
 Os dados são lidos diretamente deste repositório pela URL *raw* do GitHub, sem necessidade de upload ou credenciais. Se a pasta `data/` existir localmente, ela é usada no lugar da URL.
